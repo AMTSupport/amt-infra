@@ -42,7 +42,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          digest="$(nix-instantiate --parse hosts/hudu/application/docker-image.nix --json | jq -- -r '.attrs.imageDigest.value')"
+          digest="$(nix-instantiate --parse hosts/hudu/application/docker-image.nix --json | jq -r '.attrs.imageDigest.value')"
           echo "digest=${digest}" >> "$GITHUB_OUTPUT"
 
       - name: Update Hudu image
@@ -55,7 +55,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          new_digest="$(nix-instantiate --parse hosts/hudu/application/docker-image.nix --json | jq -- -r '.attrs.imageDigest.value')"
+          new_digest="$(nix-instantiate --parse hosts/hudu/application/docker-image.nix --json | jq -r '.attrs.imageDigest.value')"
           export NEW_DIGEST="${new_digest}"
 
           python3 <<'PY' >> "$GITHUB_OUTPUT"
