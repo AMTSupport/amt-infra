@@ -1,7 +1,7 @@
 {
   imageName = "hududocker/hudu";
-  imageDigest = "sha256:46939c7509fc8d64ff94ce64b2d39c2ebbe2300f063874c20964c11b1fd38edd";
-  hash = "sha256-qQc3dGM8d/+M6c26z0sYqdSgh7ChpNexBYwsuIAgpeY=";
+  imageDigest = "sha256:27aa811dc722477105fc20d280d2a59f8f8a4e847be54abe2127a4cbdf53c6c5";
+  hash = "sha256-F5GZA9qA7L+CiyxGK2oFfDXBC+rlY7iY0WtqVL8k0ck=";
   finalImageName = "hududocker/hudu";
   finalImageTag = "latest";
 }
