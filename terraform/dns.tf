@@ -124,7 +124,7 @@ locals {
 
 module "deepmerge" {
   source  = "Invicton-Labs/deepmerge/null"
-  version = "0.1.6"
+  version = "0.2.0"
   maps    = values(local.services)
 }
 
